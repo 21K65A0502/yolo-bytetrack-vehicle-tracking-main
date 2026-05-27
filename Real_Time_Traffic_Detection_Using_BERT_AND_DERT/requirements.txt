@@ -1,0 +1,12 @@
+# ──────────────────────────────────────────────────────────────────────────────
+#  requirements.txt — Robust Traffic Detection System
+#
+#  Install with:  pip install -r requirements.txt
+# ──────────────────────────────────────────────────────────────────────────────
+
+# Core computer-vision library
+# Includes DNN module for SSD MobileNet inference
+opencv-python>=4.8.0
+
+# Numerical computing (used for image math)
+numpy>=1.24.0
